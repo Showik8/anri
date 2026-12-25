@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  padding: 0;
+}
+
+body {
+  width: 100vw;
+  height: 100svh;
+  display: flex;
+  background-color: whitesmoke;
+  justify-content: center;
+  align-items: center;
+}
+
+div {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  text-align: center;
+  width: 300px;
+  height: 500px;
+  flex-direction: column;
+  background-color: rgb(21, 21, 120);
+  color: white;
+  border-radius: 10px;
+}
+
+input {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  color: black;
+  font-size: 20px;
+}
+
+h1 {
+  color: white;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background-color: #fff;
+  color: #000;
+}
+
+span {
+  color: red;
+  font-size: 16px;
+}
+
+.sworia {
+  background-color: green;
+}
+
+.mcdaria {
+  background-color: red;
+}
